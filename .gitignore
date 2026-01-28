@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+.next/
+.vercel/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-01-28T17:21:47.137546",
+  "capacity": 75,
+  "alerts": [
+    {
+      "date": "2026-01-31",
+      "date_formatted": "Sat 31/01",
+      "rooms": 4,
+      "occupancy": 5.333333333333334,
+      "price": 102.0,
+      "position": "MILIEU",
+      "alert": "⚠️ BAISSER PRIX",
+      "level": 2
+    },
+    {
+      "date": "2026-02-06",
+      "date_formatted": "Fri 06/02",
+      "rooms": 6,
+      "occupancy": 8.0,
+      "price": 97.0,
+      "position": "MILIEU",
+      "alert": "⚠️ BAISSER PRIX",
+      "level": 2
+    },
+    {
+      "date": "2026-02-13",
+      "date_formatted": "Fri 13/02",
+      "rooms": 14,
+      "occupancy": 18.666666666666668,
+      "price": 90.0,
+      "position": "MILIEU",
+      "alert": "⚠️ BAISSER PRIX",
+      "level": 2
+    },
+    {
+      "date": "2026-02-15",
+      "date_formatted": "Sun 15/02",
+      "rooms": 6,
+      "occupancy": 8.0,
+      "price": 91.0,
+      "position": "MILIEU",
+      "alert": "⚠️ BAISSER PRIX",
+      "level": 2
+    },
+    {
+      "date": "2026-02-22",
+      "date_formatted": "Sun 22/02",
+      "rooms": 2,
+      "occupancy": 2.666666666666667,
+      "price": 91.0,
+      "position": "MILIEU",
+      "alert": "⚠️ BAISSER PRIX",
+      "level": 2
+    }
+  ],
+  "daily_analysis": [
+    {
+      "date": "2026-01-28",
+      "rooms_booked": 61,
+      "occupancy_rate": 81.3,
+      "price": 154.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-01-29",
+      "rooms_booked": 44,
+      "occupancy_rate": 58.7,
+      "price": 121.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-01-30",
+      "rooms_booked": 9,
+      "occupancy_rate": 12.0,
+      "price": 97.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-01-31",
+      "rooms_booked": 4,
+      "occupancy_rate": 5.3,
+      "price": 102.0,
+      "position": "MILIEU",
+      "alert_level": 2
+    },
+    {
+      "date": "2026-02-01",
+      "rooms_booked": 11,
+      "occupancy_rate": 14.7,
+      "price": 98.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-02",
+      "rooms_booked": 60,
+      "occupancy_rate": 80.0,
+      "price": 134.0,
+      "position": "PLUS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-03",
+      "rooms_booked": 56,
+      "occupancy_rate": 74.7,
+      "price": 144.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-04",
+      "rooms_booked": 41,
+      "occupancy_rate": 54.7,
+      "price": 145.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-05",
+      "rooms_booked": 26,
+      "occupancy_rate": 34.7,
+      "price": 116.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-06",
+      "rooms_booked": 6,
+      "occupancy_rate": 8.0,
+      "price": 97.0,
+      "position": "MILIEU",
+      "alert_level": 2
+    },
+    {
+      "date": "2026-02-07",
+      "rooms_booked": 28,
+      "occupancy_rate": 37.3,
+      "price": 99.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-08",
+      "rooms_booked": 24,
+      "occupancy_rate": 32.0,
+      "price": 97.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-09",
+      "rooms_booked": 34,
+      "occupancy_rate": 45.3,
+      "price": 108.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-10",
+      "rooms_booked": 57,
+      "occupancy_rate": 76.0,
+      "price": 143.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-11",
+      "rooms_booked": 44,
+      "occupancy_rate": 58.7,
+      "price": 135.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-12",
+      "rooms_booked": 19,
+      "occupancy_rate": 25.3,
+      "price": 111.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-13",
+      "rooms_booked": 14,
+      "occupancy_rate": 18.7,
+      "price": 90.0,
+      "position": "MILIEU",
+      "alert_level": 2
+    },
+    {
+      "date": "2026-02-14",
+      "rooms_booked": 12,
+      "occupancy_rate": 16.0,
+      "price": 93.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-15",
+      "rooms_booked": 6,
+      "occupancy_rate": 8.0,
+      "price": 91.0,
+      "position": "MILIEU",
+      "alert_level": 2
+    },
+    {
+      "date": "2026-02-16",
+      "rooms_booked": 46,
+      "occupancy_rate": 61.3,
+      "price": 114.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-17",
+      "rooms_booked": 58,
+      "occupancy_rate": 77.3,
+      "price": 155.0,
+      "position": "PLUS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-18",
+      "rooms_booked": 22,
+      "occupancy_rate": 29.3,
+      "price": 112.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-19",
+      "rooms_booked": 29,
+      "occupancy_rate": 38.7,
+      "price": 120.0,
+      "position": "MILIEU",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-20",
+      "rooms_booked": 17,
+      "occupancy_rate": 22.7,
+      "price": 92.0,
+      "position": "MILIEU",
+      "alert_level": 1
+    },
+    {
+      "date": "2026-02-21",
+      "rooms_booked": 15,
+      "occupancy_rate": 20.0,
+      "price": 90.0,
+      "position": "MILIEU",
+      "alert_level": 1
+    },
+    {
+      "date": "2026-02-22",
+      "rooms_booked": 2,
+      "occupancy_rate": 2.7,
+      "price": 91.0,
+      "position": "MILIEU",
+      "alert_level": 2
+    },
+    {
+      "date": "2026-02-23",
+      "rooms_booked": 22,
+      "occupancy_rate": 29.3,
+      "price": 105.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-24",
+      "rooms_booked": 22,
+      "occupancy_rate": 29.3,
+      "price": 113.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-25",
+      "rooms_booked": 7,
+      "occupancy_rate": 9.3,
+      "price": 108.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    },
+    {
+      "date": "2026-02-26",
+      "rooms_booked": 4,
+      "occupancy_rate": 5.3,
+      "price": 105.0,
+      "position": "MOINS CHER",
+      "alert_level": 0
+    }
+  ]
+}
